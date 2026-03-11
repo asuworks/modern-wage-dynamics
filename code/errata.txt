@@ -1,0 +1,5 @@
+Wage Dynamics v1.0.0 errata
+
+H_W needs to be saved as H_W.copy() in two places in main.py
+
+ODD S_i for policy options should have a sigma in both equations.

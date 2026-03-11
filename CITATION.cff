@@ -1,0 +1,36 @@
+abstract: "The Modern Wage Dynamics Model is a generative model of coupled economic\
+  \ production and allocation systems. Each simulation describes a series of interactions\
+  \ between a single aggregate firm and a set of households through both labour and\
+  \ goods markets. The firm produces a representative consumption good using labour\
+  \ provided by the households, who in turn purchase these goods as desired using\
+  \ wages earned, thus the coupling. \n\nEach model iteration the firm decides wage,\
+  \ price and labour hours requested. Given price and wage, households decide hours\
+  \ worked based on their utility function for leisure and consumption. A labour market\
+  \ construct chooses the minimum of hours required and aggregate hours supplied.\
+  \ The firm then uses these inputs to produce goods. Given the hours actually worked,\
+  \ the households decide actual consumption and a  market chooses the minimum of\
+  \ goods supplied and aggregate demand. The firm uses information gained through\
+  \ observing market transactions about consumption demand to refine their conceptions\
+  \ of the population's demand. \n\nThe purpose of this model is to explore the general\
+  \ behaviour of an economy with coupled production and allocation systems, as well\
+  \ as to explore the effects of various policies on wage and production, such as\
+  \ minimum wage, tax credits, unemployment benefits, and universal income. \n\nThe\
+  \ purpose of this model is to explore the general behaviour of an economy with coupled\
+  \ production and allocation systems, directly addressing the opposing dynamics of\
+  \ higher wages suppressing labour hours but increasing demand for goods produced\
+  \ by that labour."
+authors:
+- affiliation: Arizona State University
+  email: jmappleg@asu.edu
+  family-names: Applegate
+  given-names: J M
+  orcid: https://orcid.org/0000-0002-9052-7126
+cff-version: 1.2.0
+date-released: '2022-06-05'
+doi: 10.25937/0psn-7a52
+license: CC-BY-4.0
+message: If you use this software, please cite it using the metadata from this file.
+title: Modern Wage Dynamics
+type: software
+url: https://doi.org/10.25937/0psn-7a52
+version: 1.0.0

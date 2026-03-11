@@ -1,0 +1,1030 @@
+{
+  "table_of_contents": [
+    {
+      "title": "Modern Wage Dynamics ODD",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          69.328125,
+          71.74700927734375
+        ],
+        [
+          288.3693542480469,
+          71.74700927734375
+        ],
+        [
+          288.3693542480469,
+          86.09326171875
+        ],
+        [
+          69.328125,
+          86.09326171875
+        ]
+      ]
+    },
+    {
+      "title": "0.1 Model Purpose",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          70.822265625,
+          232.214599609375
+        ],
+        [
+          192.4247283935547,
+          232.214599609375
+        ],
+        [
+          192.4247283935547,
+          244.1697998046875
+        ],
+        [
+          70.822265625,
+          244.1697998046875
+        ]
+      ]
+    },
+    {
+      "title": "0.2 Model Overview",
+      "heading_level": null,
+      "page_id": 0,
+      "polygon": [
+        [
+          70.5234375,
+          599.02734375
+        ],
+        [
+          199.37071228027344,
+          599.02734375
+        ],
+        [
+          199.37071228027344,
+          612.101806640625
+        ],
+        [
+          70.5234375,
+          612.101806640625
+        ]
+      ]
+    },
+    {
+      "title": "0.2.1 The Firm's Production Function and Hours Decision",
+      "heading_level": null,
+      "page_id": 1,
+      "polygon": [
+        [
+          71.71875,
+          631.3572082519531
+        ],
+        [
+          400.8548889160156,
+          631.3572082519531
+        ],
+        [
+          400.8548889160156,
+          642.2663116455078
+        ],
+        [
+          71.71875,
+          642.2663116455078
+        ]
+      ]
+    },
+    {
+      "title": "0.2.2 The Households' Effort and Hours Decision",
+      "heading_level": null,
+      "page_id": 2,
+      "polygon": [
+        [
+          69.92578125,
+          322.13671875
+        ],
+        [
+          349.6039123535156,
+          322.13671875
+        ],
+        [
+          349.6039123535156,
+          333.3722839355469
+        ],
+        [
+          69.92578125,
+          333.3722839355469
+        ]
+      ]
+    },
+    {
+      "title": "0.2.3 Labour is Sold Through the Market",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          72.0,
+          74.4332275390625
+        ],
+        [
+          307.79296875,
+          74.4332275390625
+        ],
+        [
+          307.79296875,
+          85.34234619140625
+        ],
+        [
+          72.0,
+          85.34234619140625
+        ]
+      ]
+    },
+    {
+      "title": "0.2.4 The Firm Produces Sugar",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          70.5234375,
+          358.0751953125
+        ],
+        [
+          253.2765350341797,
+          358.0751953125
+        ],
+        [
+          253.2765350341797,
+          368.98431396484375
+        ],
+        [
+          70.5234375,
+          368.98431396484375
+        ]
+      ]
+    },
+    {
+      "title": "0.2.5 The Households Plan Consumption",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          71.71875,
+          428.87109375
+        ],
+        [
+          304.9638366699219,
+          428.87109375
+        ],
+        [
+          304.9638366699219,
+          440.6003112792969
+        ],
+        [
+          71.71875,
+          440.6003112792969
+        ]
+      ]
+    },
+    {
+      "title": "0.2.6 Sugar is Sold Through the Market",
+      "heading_level": null,
+      "page_id": 4,
+      "polygon": [
+        [
+          70.5234375,
+          576.9212188720703
+        ],
+        [
+          299.7274169921875,
+          576.9212188720703
+        ],
+        [
+          299.7274169921875,
+          587.830322265625
+        ],
+        [
+          70.5234375,
+          587.830322265625
+        ]
+      ]
+    },
+    {
+      "title": "0.2.7 The Firm Updates Expectations",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          70.5234375,
+          155.439208984375
+        ],
+        [
+          287.8475036621094,
+          155.439208984375
+        ],
+        [
+          287.8475036621094,
+          166.34832763671875
+        ],
+        [
+          70.5234375,
+          166.34832763671875
+        ]
+      ]
+    },
+    {
+      "title": "0.3 Model Initialisation",
+      "heading_level": null,
+      "page_id": 5,
+      "polygon": [
+        [
+          71.419921875,
+          586.65234375
+        ],
+        [
+          218.40335083007812,
+          586.65234375
+        ],
+        [
+          218.40335083007812,
+          599.1217956542969
+        ],
+        [
+          71.419921875,
+          599.1217956542969
+        ]
+      ]
+    },
+    {
+      "title": "0.4 Entities, State Variables and Scale",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          70.5234375,
+          171.31640625
+        ],
+        [
+          305.36553955078125,
+          171.31640625
+        ],
+        [
+          305.36553955078125,
+          183.494873046875
+        ],
+        [
+          70.5234375,
+          183.494873046875
+        ]
+      ]
+    },
+    {
+      "title": "0.5 Process Overview and Scheduling",
+      "heading_level": null,
+      "page_id": 6,
+      "polygon": [
+        [
+          71.71875,
+          534.1366577148438
+        ],
+        [
+          300.36822509765625,
+          534.1366577148438
+        ],
+        [
+          300.36822509765625,
+          546.0918426513672
+        ],
+        [
+          71.71875,
+          546.0918426513672
+        ]
+      ]
+    },
+    {
+      "title": "save step values\nwrite dataframes to files",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          88.93598937988281,
+          74.63671875
+        ],
+        [
+          232.11793518066406,
+          74.63671875
+        ],
+        [
+          232.11793518066406,
+          102.3013916015625
+        ],
+        [
+          88.93598937988281,
+          102.3013916015625
+        ]
+      ]
+    },
+    {
+      "title": "0.6 Considerations and Explorations",
+      "heading_level": null,
+      "page_id": 8,
+      "polygon": [
+        [
+          70.5234375,
+          138.3526611328125
+        ],
+        [
+          295.2421875,
+          138.3526611328125
+        ],
+        [
+          295.2421875,
+          150.307861328125
+        ],
+        [
+          70.5234375,
+          150.307861328125
+        ]
+      ]
+    },
+    {
+      "title": "0.7 Inputs and Outputs",
+      "heading_level": null,
+      "page_id": 11,
+      "polygon": [
+        [
+          70.5234375,
+          195.31768798828125
+        ],
+        [
+          219.25221252441406,
+          195.31768798828125
+        ],
+        [
+          219.25221252441406,
+          207.27288818359375
+        ],
+        [
+          70.5234375,
+          207.27288818359375
+        ]
+      ]
+    },
+    {
+      "title": "0.8 More on the Neural Networks",
+      "heading_level": null,
+      "page_id": 12,
+      "polygon": [
+        [
+          71.71875,
+          154.61163330078125
+        ],
+        [
+          279.94873046875,
+          154.61163330078125
+        ],
+        [
+          279.94873046875,
+          166.56683349609375
+        ],
+        [
+          71.71875,
+          166.56683349609375
+        ]
+      ]
+    }
+  ],
+  "page_stats": [
+    {
+      "page_id": 0,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          119
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "Text",
+          8
+        ],
+        [
+          "SectionHeader",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 1,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          136
+        ],
+        [
+          "Line",
+          56
+        ],
+        [
+          "Text",
+          2
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 2,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          259
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 3,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          365
+        ],
+        [
+          "Line",
+          61
+        ],
+        [
+          "Text",
+          11
+        ],
+        [
+          "Equation",
+          9
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 4,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          250
+        ],
+        [
+          "Line",
+          54
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "Equation",
+          6
+        ],
+        [
+          "SectionHeader",
+          4
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 5,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          199
+        ],
+        [
+          "Line",
+          40
+        ],
+        [
+          "Text",
+          10
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 6,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          205
+        ],
+        [
+          "TableCell",
+          39
+        ],
+        [
+          "Line",
+          38
+        ],
+        [
+          "Text",
+          7
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 7,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          155
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "TableCell",
+          40
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "Code",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 8,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          222
+        ],
+        [
+          "Line",
+          46
+        ],
+        [
+          "ListItem",
+          6
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "SectionHeader",
+          2
+        ],
+        [
+          "Footnote",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 9,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          388
+        ],
+        [
+          "Line",
+          69
+        ],
+        [
+          "Text",
+          6
+        ],
+        [
+          "Equation",
+          4
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 10,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          190
+        ],
+        [
+          "Line",
+          42
+        ],
+        [
+          "TableCell",
+          33
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "ListItem",
+          3
+        ],
+        [
+          "Table",
+          2
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "TableGroup",
+          2
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "ListGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 11,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          345
+        ],
+        [
+          "TableCell",
+          78
+        ],
+        [
+          "Line",
+          44
+        ],
+        [
+          "Text",
+          4
+        ],
+        [
+          "Equation",
+          1
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Table",
+          1
+        ],
+        [
+          "Caption",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "TableGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 12,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          342
+        ],
+        [
+          "Line",
+          63
+        ],
+        [
+          "Text",
+          5
+        ],
+        [
+          "Caption",
+          2
+        ],
+        [
+          "Equation",
+          2
+        ],
+        [
+          "SectionHeader",
+          1
+        ],
+        [
+          "Picture",
+          1
+        ],
+        [
+          "Figure",
+          1
+        ],
+        [
+          "PageFooter",
+          1
+        ],
+        [
+          "PictureGroup",
+          1
+        ],
+        [
+          "FigureGroup",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    },
+    {
+      "page_id": 13,
+      "text_extraction_method": "pdftext",
+      "block_counts": [
+        [
+          "Span",
+          410
+        ],
+        [
+          "Line",
+          148
+        ],
+        [
+          "Text",
+          3
+        ],
+        [
+          "Equation",
+          3
+        ],
+        [
+          "PageFooter",
+          1
+        ]
+      ],
+      "block_metadata": {
+        "llm_request_count": 0,
+        "llm_error_count": 0,
+        "llm_tokens_used": 0,
+        "previous_text": "",
+        "previous_type": "",
+        "previous_order": 0
+      }
+    }
+  ],
+  "debug_data_path": "debug_data/ModernWageDynamicsODDv1.0.0"
+}
