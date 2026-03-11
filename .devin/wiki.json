@@ -1,0 +1,86 @@
+{
+  "repo_notes": [
+    {
+      "content": "This is the Modern Wage Dynamics Model (v1.0.0), an agent-based model (ABM) of coupled economic production and allocation systems. It simulates interactions between a single aggregate firm and n households through labour and goods markets. The firm produces a representative consumption good (sugar) using labour; households purchase goods with wages earned. The model uses efficiency wage theory where worker effort depends on wage, and the firm learns the effort-wage relationship via a neural network. The documentation follows the ODD (Overview, Design concepts, Details) protocol (Grimm et al. 2006, updated 2020) for describing agent-based models.",
+      "author": "J M Applegate"
+    },
+    {
+      "content": "The codebase is pure Python 3 with scikit-learn, numpy, and pandas dependencies. All simulation code lives in code/. The entry point is code/main.py which reads parameters from code/series_params.py and calls functions from firm_functions.py, household_functions.py, market_functions.py, and initialisation_functions.py. The existing ODD document is in docs/ModernWageDynamicsODDv1.0.0.md (published version) and draft/odd.md (updated ODD+2 draft with code verification annotations)."
+    },
+    {
+      "content": "The model supports four policy experiments: minimum wage, earned income tax credits (EITC), unemployment benefits, and universal income supplement. These modify household effort response, hours supplied, and consumption equations. Policy parameters are configured in series_params.py alongside all other simulation parameters."
+    }
+  ],
+  "pages": [
+    {
+      "title": "Model Overview",
+      "purpose": "High-level description of the Modern Wage Dynamics Model: its purpose (exploring coupled production-allocation dynamics and wage-effort feedback loops), the ODD protocol structure, author and provenance (ASU, CoMSES Net, DOI 10.25937/0psn-7a52), and repository layout (code/, docs/, draft/, research/).",
+      "parent": null
+    },
+    {
+      "title": "ODD 1 - Purpose and Patterns",
+      "purpose": "Document the model's purpose: exploring how wage dynamics, production, and consumption co-evolve under efficiency wage theory with household utility maximisation and firm learning under incomplete information. Note the absence of specified empirical patterns for model evaluation.",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "ODD 2 - Entities, State Variables, and Scales",
+      "purpose": "Document the three entity types (Firm, Households, Market mechanism), all state variables per entity (firm: omega, p, I, pi, eta, H_D, S_S, etc.; household: d_i, alpha_i, beta_i, e_i, H_i, m_i, U_i, etc.; market: aggregate variables H_S, H_M, N, S_D, S_M), all parameters (A, gamma, mu, pct, H_max, S_N, e_min, d_max, etc.), and temporal/spatial scales (monthly time steps, no spatial dimension).",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "ODD 3 - Process Overview and Scheduling",
+      "purpose": "Document the step-by-step simulation loop: firm decides hours demanded, households decide effort and hours, labour market clears, firm produces sugar, households plan consumption, sugar market clears, firm calculates profit, households calculate utility, ledgers update, firm updates neural network and adjusts wage/price. Cover the nested loop structure (parameter sets x repetitions x time steps) and scheduling (synchronous within step, sequential across steps).",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "ODD 4 - Design Concepts",
+      "purpose": "Document all eleven ODD design concepts as they apply to this model: (4.1) Basic principles - efficiency wage theory, Cobb-Douglas utility, Solow production; (4.2) Emergence - wage-effort-production dynamics emerge from micro decisions; (4.3) Adaptation - firm adjusts wage/price via heuristics; (4.4) Objectives - households maximise leisure-consumption utility, firm targets supply=demand; (4.5) Learning - firm neural network learns effort-wage curve; (4.6) Prediction - firm predicts effort via eta(omega); (4.7) Sensing - firm observes market outcomes; (4.8) Interaction - indirect via markets; (4.9) Stochasticity - household parameter draws; (4.10) Collectives - none; (4.11) Observation - output variables saved each step.",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "ODD 5 - Initialization",
+      "purpose": "Document model initialisation: household parameter draws (d_i from uniform, alpha_i/beta_i from uniform with alpha+beta=1), neural network eta initialised from a randomly selected household's effort values over a sample wage range, initial sugar demand extrapolated from one household, initial wage and price from input parameters. Cover the role of initialisation_functions.py.",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "ODD 6 - Input Data",
+      "purpose": "Document that the model uses no external time-series input data during simulation. All parameters are specified in series_params.py. Describe the parameter configuration system: fixed parameters (t_max, omega_max, H_max, mu, pct, e_min, EITC c1-c4) and multi-valued parameters (n, omega_0, A, gamma, policy flags) that generate combinatorial parameter sets.",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "ODD 7 - Submodels Overview",
+      "purpose": "Overview page for all 16 submodels, listing each with its function name, source file, and role in the simulation loop. Acts as a navigation page to the detailed submodel pages.",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "Firm Submodels",
+      "purpose": "Document the firm's submodels: (7.1) Production via Solow function Y=A(eH)^gamma in firm_functions.py:produce_supply; (7.12) Profit calculation pi=pS_M - omegaH_M in firm_functions.py:profit; (7.13) Inventory adjustment in firm_functions.py:adjust_inventory; (7.14) Wage/price update heuristics based on supply-demand imbalance and profit sign in firm_functions.py:update_wage_price; (7.15) Neural network eta update with sliding memory window of mu observations in firm_functions.py:update_eta.",
+      "parent": "ODD 7 - Submodels Overview"
+    },
+    {
+      "title": "Household Submodels",
+      "purpose": "Document the household submodels: (7.2) Optimal hours via Cobb-Douglas utility maximisation in household_functions.py:optimal_hours; (7.3) Effort determination e_i = 1-(d_i/(omega+d_i))^0.5 with policy modifications in household_functions.py:determine_effort; (7.4) Tribute hours H_N calculation in household_functions.py:tribute_hours; (7.5) Reservation wage from unemployment benefits in household_functions.py; (7.6) Hours determination with two regimes (H_N>0 vs H_N=0) in household_functions.py:determine_hours; (7.7) Consumption planning in household_functions.py:plan_consumption; (7.8) EITC tripartite calculation in household_functions.py:calculate_tau; (7.9) Utility calculation in household_functions.py:calculate_utility; (7.16) Ledger update for monetary holdings in household_functions.py:update_ledger.",
+      "parent": "ODD 7 - Submodels Overview"
+    },
+    {
+      "title": "Market Submodels",
+      "purpose": "Document the market clearing submodels: (7.10) Labour market clearing - aggregates hours supplied H_S, determines H_M=min(H_D,H_S), proportional rationing of hours worked H_W per household, and aggregation of effective effort N in market_functions.py:aggregate_effort; (7.11) Sugar market clearing - determines S_M=min(S_S,S_D), proportional rationing of sugar consumed S_C per household in market_functions.py:sell_sugar.",
+      "parent": "ODD 7 - Submodels Overview"
+    },
+    {
+      "title": "Policy Experiments",
+      "purpose": "Document the four policy interventions and how they modify the base model equations: (a) Minimum wage omega_min - floor on firm wage; (b) Unemployment benefits upsilon - creates reservation wage omega_r, modifies effort curve; (c) EITC tau - tripartite supplement function with parameters c1-c4, modifies effort, hours, and consumption; (d) Universal income sigma - modifies tribute hours and hours supplied. Show how employment rent r=omega-upsilon+tau enters the effort equation and how tau+sigma enter the budget constraint.",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "Neural Network Learning",
+      "purpose": "Document the firm's neural network expectation model eta(omega) in detail: architecture (scikit-learn MLPRegressor), initialisation from a single randomly-selected household's effort curve, training set management with sliding memory window of mu observations, how observed effort is computed from market outcomes (e_obs = S_S^(1/gamma) / H_M), and the role of eta in the firm's hours demanded decision H_D = (1/e_hat)(S_D/A)^(1/gamma).",
+      "parent": "Model Overview"
+    },
+    {
+      "title": "Simulation Configuration and Output",
+      "purpose": "Document series_params.py parameter specification, the combinatorial parameter set generation, the repetition system for stochastic runs, output CSV format (all state variables per household per step), eta state output format (set, run, step, omega, effort), and the results directory structure. Cover how to run the model (python main.py with no arguments).",
+      "parent": "Model Overview"
+    }
+  ]
+}
